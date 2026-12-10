@@ -6,8 +6,6 @@
 
 Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de software, tecnologia e soluções práticas**. Atualmente venho desenvolvendo projetos para aprimorar minhas habilidades em programação, banco de dados e desenvolvimento web.
 
-##
-
 ## 🌐 Onde me encontrar
 
 <p align="left">
@@ -22,8 +20,7 @@ Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de
   <a href="https://x.com/Carlos26771">
     <img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=x&logoColor=white" />
   </a>
-</p>
-## 
+</p> 
 
 ## 💻 Tecnologias
 
@@ -55,8 +52,6 @@ Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
 
-##
-
 ## 📚 Atualmente estudando
 
 * ☕ Java
@@ -65,9 +60,7 @@ Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de
 * 🗄️ Banco de Dados
 * 🧠 Lógica e fundamentos de programação
 * 🔧 Git e GitHub
-
-##
-
+  
 ## 🚀 Projetos
 
 Aqui você encontrará projetos desenvolvidos durante minha formação e estudos, colocando em prática conceitos de **programação, desenvolvimento web, banco de dados e engenharia de software**.
