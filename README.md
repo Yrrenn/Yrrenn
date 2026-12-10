@@ -1,6 +1,6 @@
 # Opa, fala aí! Eu sou o Carlos Nery, bem-vindo ao meu repositório! 
 
-### 💻 Analista de Sistemas e Desenvolvedor Júnior
+### 💻 Analista de Sistemas e Desenvolvedor
 
 🇧🇷 | 🎓 Análise e Desenvolvimento de Sistemas - FASIPE
 
