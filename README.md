@@ -58,7 +58,3 @@ Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de
 * 🗄️ Banco de Dados
 * 🧠 Lógica e fundamentos de programação
 * 🔧 Git e GitHub
-  
-## 🚀 Projetos
-
-Aqui você encontrará projetos desenvolvidos durante minha formação e estudos, colocando em prática conceitos de **programação, desenvolvimento web, banco de dados e engenharia de software**.
