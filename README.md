@@ -6,7 +6,7 @@
 
 Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de software, tecnologia e soluções práticas**. Atualmente venho desenvolvendo projetos para aprimorar minhas habilidades em programação, banco de dados e desenvolvimento web.
 
----
+##
 
 ## 🌐 Onde me encontrar
 
