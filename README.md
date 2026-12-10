@@ -23,7 +23,7 @@ Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de
     <img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=x&logoColor=white" />
   </a>
 </p>
----
+## 
 
 ## 💻 Tecnologias
 
@@ -55,7 +55,7 @@ Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
 
----
+##
 
 ## 📚 Atualmente estudando
 
@@ -66,7 +66,7 @@ Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de
 * 🧠 Lógica e fundamentos de programação
 * 🔧 Git e GitHub
 
----
+##
 
 ## 🚀 Projetos
 
