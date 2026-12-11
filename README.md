@@ -1,10 +1,6 @@
 # Opa, fala aí! Eu sou o Carlos Nery, bem-vindo ao meu repositório! 
 
-### 💻 Analista de Sistemas e Desenvolvedor
-
-🇧🇷 | 🎓 Análise e Desenvolvimento de Sistemas - FASIPE
-
-Sou estudante e desenvolvedor em formação, interessado em **desenvolvimento de software, tecnologia e soluções práticas**. Atualmente venho desenvolvendo projetos para aprimorar minhas habilidades em programação, banco de dados e desenvolvimento web.
+### 🇧🇷 | 💻 Analista de Sistemas e Desenvolvedor
 
 ## 🌐 Onde me encontrar
 
